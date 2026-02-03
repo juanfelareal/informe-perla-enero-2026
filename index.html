@@ -202,7 +202,7 @@
 
             .big-quote { font-size: 26px; }
 
-            .action-grid { grid-template-columns: 1fr; gap: 16px; }
+            .action-grid { grid-template-columns: 1fr !important; gap: 16px; max-width: 100% !important; }
             .action-card { padding: 22px 20px; }
             .action-product { font-size: 18px; }
 
@@ -410,29 +410,47 @@
         <div class="slide slide-light" id="slide10">
             <span class="section-tag">Plan de acci&oacute;n</span>
             <h2>C&oacute;mo <span class="highlight">escalar</span></h2>
-            <div class="action-grid">
+            <div class="action-grid" style="grid-template-columns: repeat(4, 1fr); max-width: 1100px;">
                 <div class="action-card primary">
                     <div class="action-title">Producto ancla</div>
                     <div class="action-product">T-shirts</div>
                     <ul class="action-list">
-                        <li>Centro de la comunicaci&oacute;n</li>
-                        <li>Puerta de entrada al embudo</li>
-                        <li>Producto ancla para combos</li>
-                        <li>Alto margen para Perla</li>
+                        <li>Centro de comunicaci&oacute;n</li>
+                        <li>Entrada al embudo</li>
+                        <li>Ancla para combos</li>
+                        <li>Alto margen</li>
                     </ul>
                 </div>
                 <div class="action-card">
-                    <div class="action-title">Productos complemento</div>
+                    <div class="action-title">Complementos</div>
                     <div class="action-product">Bandanas &amp; Totes</div>
                     <ul class="action-list">
-                        <li>Excelente upsell post-compra</li>
+                        <li>Upsell post-compra</li>
                         <li>Combinar con camisetas</li>
                         <li>Bundles por colecci&oacute;n</li>
-                        <li>Subir ticket promedio</li>
+                    </ul>
+                </div>
+                <div class="action-card primary">
+                    <div class="action-title">Propuesta 1</div>
+                    <div class="action-product">Env&iacute;o inteligente</div>
+                    <ul class="action-list">
+                        <li><strong>Gratis desde $260K</strong></li>
+                        <li>Ticket actual: $239K</li>
+                        <li>Solo +$21K para subir</li>
+                        <li>Empuja el 2do producto</li>
+                    </ul>
+                </div>
+                <div class="action-card primary">
+                    <div class="action-title">Propuesta 2</div>
+                    <div class="action-product">Bundles oficiales</div>
+                    <ul class="action-list">
+                        <li><strong>&ldquo;Look Perla&rdquo;</strong></li>
+                        <li>Camiseta + Tote = -10%</li>
+                        <li>Bandana + T-shirt = -8%</li>
                     </ul>
                 </div>
             </div>
-            <div class="insight-box" style="margin-top: 24px; max-width: 900px;">
+            <div class="insight-box" style="margin-top: 24px; max-width: 1100px;">
                 <span class="insight-text"><span class="insight-icon">&#128640;</span> Para escalar: <strong>subir ticket promedio</strong> + <strong>mejorar margen por pedido</strong> + <strong>reducir dependencia de un solo creativo</strong></span>
             </div>
         </div>
